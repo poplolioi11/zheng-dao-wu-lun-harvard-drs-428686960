@@ -1,0 +1,29 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《證道五論》五卷（濟南救世會藏板，DRS 428686960）轉錄 / Zheng dao wu lun, 5 juan (Ji’nan, DRS 428686960). A transcription",
+  "version": "0.2.0",
+  "message": "Cite this transcription version and its source canvas or column identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "references": [
+    {
+      "type": "book",
+      "title": "證道五論",
+      "authors": [
+        {
+          "name": "秀華陽"
+        }
+      ],
+      "publisher": {
+        "name": "濟南救世會"
+      },
+      "url": "https://id.lib.harvard.edu/alma/990094321010203941/catalog"
+    }
+  ]
+}
