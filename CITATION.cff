@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "《證道五論》五卷（濟南救世會藏板，DRS 428686960）轉錄 / Zheng dao wu lun, 5 juan (Ji’nan, DRS 428686960). A transcription",
+  "title": "《證道五論》五卷(濟南救世會藏板,DRS 428686960)轉錄 / Zheng dao wu lun, 5 juan (Ji'nan, DRS 428686960). A transcription",
   "version": "0.2.0",
   "message": "Cite this transcription version and its source canvas or column identifier.",
   "authors": [
@@ -24,6 +24,32 @@
         "name": "濟南救世會"
       },
       "url": "https://id.lib.harvard.edu/alma/990094321010203941/catalog"
+    }
+  ],
+  "keywords": [
+    "宗教史",
+    "書籍史",
+    "晚清",
+    "基督教史",
+    "木刻印刷",
+    "聖經引文",
+    "證道五論",
+    "秀華陽",
+    "History of religion",
+    "Book history",
+    "Late Qing",
+    "Christianity in China",
+    "Woodblock printing",
+    "Biblical quotations",
+    "Zheng dao wu lun",
+    "Xiuhuayang"
+  ],
+  "doi": "10.5281/zenodo.25650697",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25650696",
+      "description": "Zenodo series DOI for all versions"
     }
   ]
 }
